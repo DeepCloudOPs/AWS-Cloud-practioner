@@ -34,10 +34,3 @@ The system architecture showcases a secure static hosting pattern utilizing the 
 
 ---
 
-## 📂 Project Structure
-
-```text
-├── index.html          # Core portfolio webpage interface
-├── assets/             # Images, styling frameworks, and visual media 
-├── documentation/      # Architectural review screenshots and project proof logs
-└── README.md           # Structural documentation guide
